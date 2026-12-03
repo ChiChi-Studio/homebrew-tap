@@ -12,6 +12,15 @@ Install:
 brew install --cask chichi-studio/tap/cctoolify
 ```
 
+### License
+
+CCToolify is free to try for 7 days. After the trial it shows sizes only until you add a license.
+
+- **$19.99, one-time payment.** No subscription. One license works on 2 Macs.
+- Buy: https://cctoolify.com/pricing. Your license key arrives by email. Enter it in CCToolify to unlock.
+- Lost your key? https://cctoolify.com/recover emails it again to the address you bought with.
+- Questions: https://cctoolify.com/contact
+
 CCToolify updates itself (Sparkle), so `brew upgrade` leaves it alone unless you run `brew upgrade --greedy`.
 
 Uninstall (first turn off the network filter in CCToolify, Settings > Network, so macOS removes its system extension):
