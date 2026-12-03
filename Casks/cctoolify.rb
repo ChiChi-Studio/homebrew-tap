@@ -1,6 +1,6 @@
 cask "cctoolify" do
   version "1.0.2,6"
-  sha256 "41d862d528b4c138aad9417524d8083cbfed86ecd792b3d010524d4567c4d90f"
+  sha256 "22ec120988f6412c630defcff4d4b318cb43d02ff00a533182a7ce15fa04ccfd"
 
   url "https://github.com/ChiChi-Studio/cctoolify-releases/releases/download/v#{version.csv.first}/cctoolify-#{version.csv.first}-#{version.csv.second}.dmg",
       verified: "github.com/ChiChi-Studio/cctoolify-releases/"
