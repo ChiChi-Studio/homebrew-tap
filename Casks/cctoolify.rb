@@ -2,8 +2,7 @@ cask "cctoolify" do
   version "1.0.3,8"
   sha256 "e38ea99eb4266a46932eeef57518648272d8fe37bce2720bf600e0a85dc5676a"
 
-  url "https://github.com/ChiChi-Studio/cctoolify-releases/releases/download/v#{version.csv.first}/cctoolify-#{version.csv.first}-#{version.csv.second}.dmg",
-      verified: "github.com/ChiChi-Studio/cctoolify-releases/"
+  url "https://github.com/ChiChi-Studio/cctoolify-releases/releases/download/v#{version.csv.first}/cctoolify-#{version.csv.first}-#{version.csv.second}.dmg"
   name "CCToolify"
   desc "Disk cleaner, port manager and network connection monitor for developers"
   homepage "https://cctoolify.com/"
