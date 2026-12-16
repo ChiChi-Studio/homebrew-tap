@@ -1,10 +1,10 @@
 cask "cctoolify" do
-  version "1.0.3,8"
-  sha256 "e38ea99eb4266a46932eeef57518648272d8fe37bce2720bf600e0a85dc5676a"
+  version "1.3.0,15"
+  sha256 "1aef6f2a26088e6cb26ea0650412ef91c3dbc00895aaabde48bf034c328a4ab7"
 
   url "https://github.com/ChiChi-Studio/cctoolify-releases/releases/download/v#{version.csv.first}/cctoolify-#{version.csv.first}-#{version.csv.second}.dmg"
   name "CCToolify"
-  desc "Disk cleaner, port manager and network connection monitor for developers"
+  desc "Disk cleaner, port manager, network monitor and local proxy for developers"
   homepage "https://cctoolify.com/"
 
   livecheck do
